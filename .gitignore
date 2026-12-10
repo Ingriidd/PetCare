@@ -39,3 +39,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# arquivos locais (não vão para o GitHub)
+*.apk
+.idea/
+.claude/
+.vscode/
