@@ -1,0 +1,15 @@
+export const CORES = {
+  primaria: '#2F6F68',
+  primariaEscura: '#1E4D48',
+  primariaClara: '#4A8F87',
+  menta: '#A9DCD6',
+  creme: '#FFF4D6',
+  cremeEscuro: '#F2E2B3',
+  fundo: '#EEF7F5',
+  branco: '#FFFFFF',
+  texto: '#1E3B38',
+  textoSuave: '#6B7F7C',
+  borda: '#DCE9E6',
+  placeholder: '#9AAEAA',
+  perigo: '#C0504D',
+};
